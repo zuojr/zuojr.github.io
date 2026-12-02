@@ -8,13 +8,7 @@
         </div>
         <div class="education-details">
           <div class="education-heading">
-            <h3>
-              {% if entry.url %}
-                <a href="{{ entry.url | escape }}" target="_blank" rel="external noopener noreferrer">{{ entry.institution }}</a>
-              {% else %}
-                {{ entry.institution }}
-              {% endif %}
-            </h3>
+            <h3>{{ entry.institution }}</h3>
             <p class="education-dates">{{ entry.dates }}</p>
           </div>
           {% if entry.school %}
